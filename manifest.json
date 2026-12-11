@@ -1,0 +1,31 @@
+{
+  "id": "aigo",
+  "name": "爱果短剧",
+  "version": "1.0.0",
+  "description": "黄果短剧 · 爱果原创 · 魔改短剧",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": ["aigo.me", "www.aigo.me", "worker.aigo.me"],
+  "capabilities": ["search", "account", "rankings"],
+  "aliases": ["aigo.me", "www.aigo.me"],
+  "baseUrl": "https://aigo.me",
+  "allowEmptyCatalog": true,
+  "rankings": [
+    {
+      "id": "aigo-heat",
+      "name": "最热榜",
+      "description": "爱果短剧按热度排序。"
+    },
+    {
+      "id": "aigo-updated",
+      "name": "最近更新",
+      "description": "爱果短剧按最新更新分集时间排序。"
+    },
+    {
+      "id": "aigo-uploaded",
+      "name": "最新上传",
+      "description": "爱果短剧按新剧上架时间排序。"
+    }
+  ]
+}
